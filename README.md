@@ -12,10 +12,10 @@ What I enjoy most is turning complex financial analysis into clear, practical op
 
 
 #### ⚒ Languages and Tools
-- Python
-- SQL
 - Power BI
 - Excel
+- SQL
+- Python
 - VS Code
 
 
